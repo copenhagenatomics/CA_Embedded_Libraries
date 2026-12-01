@@ -176,8 +176,8 @@ static const char* productType(uint8_t id) {
             return "AnalogInput";
         case GasSampler:
             return "GasSampler";
-        case AnalogOutput:
-            return "AnalogOutput";
+        case TemperatureDummy:
+            return "TemperatureDummy";
         case AnalogInputCal:
             return "AnalogInputCal";
         case OxygenIntegrated:
