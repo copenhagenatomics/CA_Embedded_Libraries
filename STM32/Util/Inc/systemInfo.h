@@ -88,7 +88,7 @@ typedef enum {
     FanController         = 26,
     AnalogInput           = 27,
     GasSampler            = 28,
-    AnalogOutput          = 29,
+    TemperatureDummy      = 29,
     AnalogInputCal        = 30,
     OxygenIntegrated      = 31,
     DC_BoardCal           = 32,
